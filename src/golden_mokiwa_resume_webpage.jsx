@@ -90,7 +90,7 @@ export default function GoldenMokiwaResumePage() {
                 Enterprise Endpoint Engineer with 10+ years of experience across financial, federal, and healthcare environments, specializing in SCCM, Intune, Nexthink, automation, endpoint security, and modern device management.
               </p>
               <div className="mt-6 flex flex-wrap gap-3 text-sm text-slate-200">
-                <span className="rounded-full bg-white/10 px-4 py-2">Albany, NY</span>
+                <span className="rounded-full bg-white/10 px-4 py-2"> NY | DC | MD | VA </span>
                 <span className="rounded-full bg-white/10 px-4 py-2">Open to consulting / contract roles</span>
                 <span className="rounded-full bg-white/10 px-4 py-2">6K to 750K+ endpoint environments</span>
               </div>
